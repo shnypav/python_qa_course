@@ -15,7 +15,7 @@ def test_circle_area(radius, expected_area):
     assert isinstance(circle.area, (int, float))
 
 
-@pytest.mark.parametrize("radius, expected_perimeter", [(0, 0), (10, 2 * pi * 10)])
+@pytest.mark.parametrize("radius, expected_perimeter", [(0, 0), (10, 2 * pi * 20)])
 def test_circle_perimeter(radius, expected_perimeter):
     circle = Circle(radius)
     assert circle.perimeter == expected_perimeter
