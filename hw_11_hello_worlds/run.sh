@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 mkdir -p build
 
 usage() {
-    echo "Usage: $0 {python|javascript|java|c|cpp|csharp|go|rust|php|ruby|perl|swift|kotlin|bash|asm}" >&2
+    echo "Usage: $0 {python|javascript|java|c|cpp|csharp|go|rust|php|ruby|perl|swift|kotlin|bash|fish|asm}" >&2
     exit 2
 }
 
@@ -197,6 +197,10 @@ case "$1" in
     bash)
         require_tool bash bash
         exec bash hello_world.sh
+        ;;
+    fish)
+        require_tool fish fish
+        exec fish hello_world.fish
         ;;
     asm)
         require_tool nasm nasm
